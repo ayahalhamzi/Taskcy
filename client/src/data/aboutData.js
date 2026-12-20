@@ -18,7 +18,7 @@ export const aiUsage = [
         tool: "Claude (Anthropic)",
         purpose:
             "Scaffolded the Express/Mongoose backend, async Redux thunks, Docker setup and automated tests; each member reviewed and can explain their modules.",
-        estimate: "[~__% — fill in honestly per student]"
+       
     }
 ]
 
