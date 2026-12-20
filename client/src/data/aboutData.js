@@ -2,12 +2,12 @@
 // The handbook requires this page to match the AI declaration in the Project Report.
 export const developers = [
     {
-        name: "[Student 1 name]",
+        name: "[Aya AL-Hamzi]",
         role: "Frontend (React components, Redux slices)",
         modules: "UI components, Redux Toolkit store, task form"
     },
     {
-        name: "[Student 2 name]",
+        name: "[Aya AL-Khanjari]",
         role: "Backend & Database (Express API, MongoDB, business logic)",
         modules: "REST API, validation, MongoDB collections, location service"
     }
