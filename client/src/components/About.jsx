@@ -33,7 +33,6 @@ export default function About() {
                         <tr>
                             <th>Tool</th>
                             <th>Purpose</th>
-                            <th>Est. % AI-assisted</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -41,7 +40,6 @@ export default function About() {
                             <tr key={a.tool}>
                                 <td>{a.tool}</td>
                                 <td>{a.purpose}</td>
-                                <td>{a.estimate}</td>
                             </tr>
                         ))}
                     </tbody>

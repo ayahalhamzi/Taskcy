@@ -1,5 +1,3 @@
-// TODO: replace the placeholders below with your real names, roles, references and honest AI-usage details.
-// The handbook requires this page to match the AI declaration in the Project Report.
 export const developers = [
     {
         name: "Aya AL-Hamzi",
@@ -17,8 +15,7 @@ export const aiUsage = [
     {
         tool: "Claude (Anthropic)",
         purpose:
-            "Scaffolded the Express/Mongoose backend, async Redux thunks, Docker setup and automated tests; each member reviewed and can explain their modules.",
-        
+            "Scaffolded the Express/Mongoose backend, async Redux thunks, Docker setup and automated tests; each member reviewed and can explain their modules."
     }
 ]
 
